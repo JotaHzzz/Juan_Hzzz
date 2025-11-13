@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portafolio / Hoja de Vida – Juan Hernández</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="logo">JuanHdz</div>
+    <ul class="menu">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#sobre">Sobre mí</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header id="inicio" class="banner">
+    <div class="banner-texto">
+      <h1>Ilustración, diseño y creatividad sin límites</h1>
+      <p>Explora mundos visuales llenos de energía, color y personajes con alma.</p>
+      <div class="cta-group">
+        <a class="btn-primario" href="#proyectos">Ver proyectos</a>
+        <a class="btn-secundario" href="#sobre">Sobre mí</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SOBRE MÍ -->
+    <section id="sobre" class="container panel">
+      <h2>Perfil</h2>
+      <p>
+        Soy estudiante de Diseño Gráfico apasionado por la ilustración, el manga y la creación de personajes. 
+        Mi enfoque combina dibujo tradicional, técnicas digitales y narrativa visual para dar vida a universos únicos.
+      </p>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="container panel">
+      <h2>Habilidades y Herramientas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Habilidad</th>
+            <th>Nivel</th>
+            <th>Experiencia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Ilustración Digital (Clip Studio / Photoshop)</td>
+            <td>Avanzado</td>
+            <td>4 años</td>
+          </tr>
+          <tr>
+            <td>Diseño de Personajes</td>
+            <td>Avanzado</td>
+            <td>3 años</td>
+          </tr>
+          <tr>
+            <td>Colorización y Sombras</td>
+            <td>Intermedio</td>
+            <td>2 años</td>
+          </tr>
+          <tr>
+            <td>Diseño Editorial y Layout</td>
+            <td>Intermedio</td>
+            <td>2 años</td>
+          </tr>
+          <tr>
+            <td>Edición y Montaje (Premiere / After Effects)</td>
+            <td>Básico</td>
+            <td>1 año</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="container panel">
+      <h2>Proyectos de Manga e Ilustración</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="imagenes-proyecto">
+            <img src="img/portada 1 copia.jpg" alt="Diseño de personaje - Prota Shonen">
+          </div>
+          <div class="card-content">
+            <h3>“Soul Blade” – Concepto de Manga Shonen</h3>
+            <ol>
+              <li>Diseño de personajes principales.</li>
+              <li>Storyboards y primeras páginas del manga.</li>
+              <li>Colores y texturas para impresión digital.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="imagenes-proyecto">
+            <img src="img/portada 2 copia.jpg" alt="Personaje femenino cyberpunk">
+          </div>
+          <div class="card-content">
+            <h3>“Neon Pulse” – Arte Cyberpunk</h3>
+            <ol>
+              <li>Ilustraciones en estética neón y futurista.</li>
+              <li>Diseño de pósteres y portadas para artbook.</li>
+              <li>Enfoque en iluminación digital y narrativa visual.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="imagenes-proyecto">
+            <img src="img/portada 3 copia.jpg" alt="Storyboard slice of life">
+          </div>
+          <div class="card-content">
+            <h3>“Kumo no Yume” – Cómic Slice of Life</h3>
+            <ol>
+              <li>Creación de historia original con guion visual.</li>
+              <li>Expresividad facial y desarrollo emocional.</li>
+              <li>Composición de escenas en estilo manga japonés.</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="container panel">
+      <h2>Contáctame</h2>
+      <form class="contact-form">
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" type="text" placeholder="Tu nombre completo" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Correo</label>
+          <input id="email" type="email" placeholder="tunombre@correo.com" required />
+        </div>
+
+        <div class="field full">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primario">Enviar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Portafolio de Juan Hernández. Todos los derechos reservados.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
